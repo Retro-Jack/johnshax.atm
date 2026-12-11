@@ -10,15 +10,15 @@ connected  to  an  ATM and extracts the
 PIN.
 
 The  real  Atari Portfolio could not do
-any  such  thing  --  the  gag  is pure
-Hollywood -- but the little computer on
+any  such  thing  -  the  gag  is  pure
+Hollywood  - but the little computer on
 screen  was genuine, so we've recreated
 the  movie  effect here in an authentic
 environment.
 
 
 RUNNING IT
-----------
+-----
 
   PIN        the number the film lands
              on, 9003.
@@ -32,10 +32,10 @@ stands.
 
 
 WHAT YOU SEE
-------------
+------
 
-  1. A title card -- PIN IDENTIFICATION
-     PROGRAM -- then a pause.
+  1. A title card - PIN IDENTIFICATION
+     PROGRAM - then a pause.
   2. A row of reference digits, 39 wide
      to suit the 40-column screen.
   3. Fourteen rows of racing numbers
@@ -47,7 +47,7 @@ WHAT YOU SEE
 
 
 HOW IT WORKS
-------------
+------
 
 No  magic, just a short Pascal program;
 PIN.PAS  is  here  beside it if you are
