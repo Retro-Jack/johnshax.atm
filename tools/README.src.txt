@@ -7,7 +7,7 @@ The real Atari Portfolio could not do any such thing - the gag is pure Hollywood
 
 
 RUNNING IT
------
+----------
 
   PIN        the number the film lands
              on, 9003.
@@ -19,7 +19,7 @@ Anything that is not exactly four digits is ignored and the default stands.
 
 
 WHAT YOU SEE
-------
+------------
 
   1. A title card - PIN IDENTIFICATION
      PROGRAM - then a pause.
@@ -34,7 +34,7 @@ WHAT YOU SEE
 
 
 HOW IT WORKS
-------
+------------
 
 No magic, just a short Pascal program; PIN.PAS is here beside it if you are curious. The racing digits are ordinary pseudo-random numbers and the "result" is simply printed at the end. It only ever looks clever.
 

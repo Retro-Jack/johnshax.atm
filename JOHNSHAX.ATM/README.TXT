@@ -18,7 +18,7 @@ environment.
 
 
 RUNNING IT
------
+----------
 
   PIN        the number the film lands
              on, 9003.
@@ -32,7 +32,7 @@ stands.
 
 
 WHAT YOU SEE
-------
+------------
 
   1. A title card - PIN IDENTIFICATION
      PROGRAM - then a pause.
@@ -47,7 +47,7 @@ WHAT YOU SEE
 
 
 HOW IT WORKS
-------
+------------
 
 No  magic, just a short Pascal program;
 PIN.PAS  is  here  beside it if you are
