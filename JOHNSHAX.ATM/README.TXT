@@ -6,8 +6,8 @@ Portfolio's  SYSTEM folder: a re-creat-
 ion  of  the  cash-machine  stunt  from
 Terminator   2:  Judgment  Day  (1991),
 where  a  palmtop just like this one is
-connected  to  an ATM and talks the PIN
-out of it.
+connected  to  an  ATM and extracts the
+PIN.
 
 The  real  Atari Portfolio could not do
 any  such  thing  --  the  gag  is pure
