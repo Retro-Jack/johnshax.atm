@@ -1,7 +1,7 @@
 EASY MONEY
 ==========
 
-A little keepsake tucked away in the Portfolio's SYSTEM folder: a re-creation of the cash-machine stunt from Terminator 2: Judgment Day (1991), where a palmtop just like this one is attached to an ATM and talks the PIN out of it.
+A little keepsake tucked away in the Portfolio's SYSTEM folder: a re-creation of the cash-machine stunt from Terminator 2: Judgment Day (1991), where a palmtop just like this one is connected to an ATM and talks the PIN out of it.
 
 The real Atari Portfolio could not do any such thing -- the gag is pure Hollywood -- but the little computer on screen was genuine, so we've recreated the movie effect here in an authentic environment.
 
