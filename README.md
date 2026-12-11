@@ -2,7 +2,7 @@
 
 **A clean-room re-creation of the *Terminator 2* ATM-hack gag, as a tiny DOS program for the Atari Portfolio.** — v1.00
 
-In *Terminator 2: Judgment Day* (1991), a young John Connor attaches a palmtop to
+In *Terminator 2: Judgment Day* (1991), a young John Connor connects a palmtop to
 a cash machine, taps a key, and watches it churn through digits until it lands on
 the card's PIN. That palmtop was a real, shipping machine — the **Atari
 Portfolio** (1989), the first pocket MS-DOS computer. The real Portfolio could
